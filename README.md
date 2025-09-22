@@ -77,13 +77,5 @@ curl (Unix/macOS, or Windows using `curl.exe`):
 - SQLite FTS5 is fast and easy for keyword scoring. Setting a threshold is crucial for honest abstention.
 - The pipeline is reproducible and runs on CPU with free models.
 
-## AI Usage Disclosure
-
-AI was used selectively as a coding assistant for small improvements and troubleshooting. The system architecture, core implementation (ingestion/chunking, embeddings + FAISS, baseline search, hybrid reranker, and FastAPI `/ask`), and evaluation were designed, integrated, and validated by me.
-
-Examples of assistance: confirming BM25 normalization behavior in SQLite FTS5, suggesting safe query sanitization for `MATCH`, PowerShell request syntax, and minor refactors/documentation polish (including the evaluation script that prints the results table).
-
-All code was reviewed and tested locally. The project uses only public data listed in `data/sources.json`, no paid APIs, CPU-only execution, and reproducible steps.
-
 
 
