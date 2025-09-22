@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+pdfplumber
+fastapi
+uvicorn
+requests
+pandas
+chromadb
+python-dotenv
